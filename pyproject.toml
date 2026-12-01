@@ -12,6 +12,9 @@ target-version = "py312"
 line-length = 120
 
 [tool.ruff.lint]
+# Pin ruff's classic default set so newer ruff releases (which enable many
+# more rules by default) do not silently break CI.
+select = ["E4", "E7", "E9", "F"]
 ignore = ["E501", "F821"]
 
 # === FIXED FOR grounded_agent_forge ===
