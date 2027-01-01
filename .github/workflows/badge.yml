@@ -22,7 +22,7 @@ jobs:
           echo '{"schemaVersion": 1, "label": "Status", "message": "evolving", "color": "green"}' > badge.json
 
       - name: Upload badge
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: status-badge
           path: badge.json
